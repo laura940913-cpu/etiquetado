@@ -1,0 +1,8287 @@
+[
+  {
+    "tokenized_text": [
+      "emesis",
+      "nutricion"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "NO-RAM"
+      ],
+      [
+        1,
+        1,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "delirium",
+      "hiperactivo",
+      "multifactorial",
+      "suspendo",
+      "trazodona",
+      "sugiero",
+      "cambio",
+      "metoclopramida",
+      "alto",
+      "potencial",
+      "deliriogenico"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "suspendo",
+      "linezolid",
+      "trombocitopenia"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "empeoró",
+      "l",
+      "ahiperkalemia",
+      "suspendo",
+      "ara",
+      "2"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Suspendo",
+      "pregabalina",
+      "por",
+      "potenciaL",
+      "deliriogénico"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "emesis",
+      "ligera",
+      "somnolencia",
+      "regular",
+      "tolerancia",
+      "a",
+      "dosis",
+      "alta",
+      "del",
+      "tapentadol",
+      "suspendemos",
+      "asi",
+      "como",
+      "la",
+      "difenhidramina"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ],
+      [
+        14,
+        14,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "somnolencia",
+      "clonazepam"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Suspendo",
+      "hidromorfona",
+      "somnolencia"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "suspendo",
+      "pregabalina",
+      "por",
+      "su",
+      "potencial",
+      "deliriogénico"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "No",
+      "toleró",
+      "espironolactona",
+      "por",
+      "hiperkalemia",
+      "leve",
+      "peristente",
+      "la",
+      "suspendo"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ],
+      [
+        4,
+        5,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "eritema",
+      "facial",
+      "reaccion",
+      "tardia",
+      "dipirona"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Exantema",
+      "macular",
+      "secundario",
+      "a",
+      "dipirona"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "abundantes",
+      "secreciones",
+      "ketamina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "abstiencia",
+      "fentanil",
+      "y",
+      "midazolam"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "dexmedetomidina",
+      "bradicardia",
+      "sinual"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "diarrea",
+      "antibiótico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "emesis",
+      "antibiótico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "fentanilo",
+      "bradicardias"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        1,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "quetiapina",
+      "somnolencia",
+      "diurna"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "efecto",
+      "paradojal",
+      "con",
+      "el",
+      "loraepam",
+      "suspendo"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "piperacilina",
+      "tazobactam",
+      "y",
+      "vancomicina",
+      "aumento",
+      "de",
+      "función",
+      "renal",
+      "y",
+      "azoados",
+      "suspenden",
+      "antimicrobianos"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "MED-RAM"
+      ],
+      [
+        4,
+        9,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "está",
+      "sobreanticoagulada",
+      "por",
+      "lo",
+      "que",
+      "suspendo",
+      "warfarina"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Aripiprazol",
+      "refieren",
+      "movimientos",
+      "distonicos",
+      "en",
+      "extremidades",
+      "con",
+      "ataxia",
+      "hiporexia",
+      "movimientos",
+      "inmotivados",
+      "de",
+      "extremidades",
+      "superiores",
+      "ademas",
+      "con",
+      "relejacion",
+      "de",
+      "esfinteres"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ],
+      [
+        9,
+        13,
+        "RAM"
+      ],
+      [
+        16,
+        18,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "memantina",
+      "sindrome",
+      "neuroléptico",
+      "maligno"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "cefazolina",
+      "se",
+      "la",
+      "aplicaron",
+      "en",
+      "bolo",
+      "tuvo",
+      "lesiones",
+      "cutáneas",
+      "eritema",
+      "de",
+      "pabellones",
+      "auriculares",
+      "y",
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        7,
+        8,
+        "RAM"
+      ],
+      [
+        9,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        14,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "anafilaxia",
+      "por",
+      "trimetropim",
+      "/",
+      "sulfametoxazol"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "suero",
+      "oral",
+      "le",
+      "dio",
+      "náuseas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "vitamina",
+      "C",
+      "+",
+      "procaina",
+      "al",
+      "1%",
+      "y",
+      "un",
+      "complejo",
+      "de",
+      "oligoelemntos",
+      "presenta",
+      "sensacion",
+      "de",
+      "mareo",
+      "debilidad",
+      "escalofrios",
+      "y",
+      "varios",
+      "episodios",
+      "de",
+      "emesis"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "MED-RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        10,
+        10,
+        "MED-RAM"
+      ],
+      [
+        14,
+        14,
+        "RAM"
+      ],
+      [
+        15,
+        15,
+        "RAM"
+      ],
+      [
+        21,
+        21,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "brote",
+      "clindamicina",
+      "sin",
+      "compromiso",
+      "organico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "recibió",
+      "manejo",
+      "con",
+      "clindamicina",
+      "Posteriormente",
+      "presenta",
+      "brote",
+      "en",
+      "piel"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        6,
+        8,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "miopatía",
+      "y",
+      "rabdomiolisis",
+      "posiblemente",
+      "asociada",
+      "a",
+      "consumo",
+      "de",
+      "Rosuvastatina",
+      ","
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "reacción",
+      "de",
+      "hipersensibilidad",
+      "al",
+      "metotrexate"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "nefritis",
+      "tubulointersticial",
+      "secundaria",
+      "a",
+      "antibiótico"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "ve",
+      "las",
+      "cosas",
+      "mas",
+      "grandes",
+      "despues",
+      "de",
+      "ingesta",
+      "de",
+      "quetiapina"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "prurito",
+      "sin",
+      "sustrato",
+      "+",
+      "dolor",
+      "abdominal",
+      "+",
+      "diarrea",
+      "durante",
+      "administración",
+      "de",
+      "Ceftolozano",
+      "tazobactam"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        4,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        11,
+        12,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "alucinaciones",
+      "visuales",
+      "e",
+      "inquietud",
+      "por",
+      "el",
+      "uso",
+      "de",
+      "los",
+      "esteroides",
+      "en",
+      "dosis",
+      "altas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Asociado",
+      "a",
+      "los",
+      "esteroides",
+      "tiene",
+      "insomnio"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "HCTZ",
+      "sospecha",
+      "de",
+      "SIADH",
+      "paraneoplásico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        3,
+        4,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hipomagnesemia",
+      "probablemente",
+      "carencial",
+      "y",
+      "asociada",
+      "a",
+      "diuretico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hemorragia",
+      "intraparenquimatosa",
+      "asociada",
+      "a",
+      "uso",
+      "de",
+      "apixabán"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Deterioro",
+      "bioquimico",
+      ",",
+      "que",
+      "asociamos",
+      "a",
+      "la",
+      "admon",
+      "de",
+      "AINES"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "rash",
+      "acneiforme",
+      "facial",
+      ",",
+      "por",
+      "lo",
+      "que",
+      "fue",
+      "valorada",
+      "por",
+      "el",
+      "servicio",
+      "de",
+      "dermatología",
+      ".",
+      "Se",
+      "planteó",
+      "como",
+      "posible",
+      "reacción",
+      "secundaria",
+      "a",
+      "una",
+      "única",
+      "dosis",
+      "de",
+      "dexametasona"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        26,
+        26,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "evento",
+      "paroxístico",
+      "después",
+      "de",
+      "las",
+      "vacunas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        5,
+        5,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hemorragia",
+      "digestiva",
+      "superior",
+      "en",
+      "probable",
+      "relación",
+      "con",
+      "consumo",
+      "de",
+      "AINE"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "AINES",
+      "por",
+      "tiempo",
+      "porlongado",
+      "desencadenando",
+      "inicialmente",
+      "sintomas",
+      "dispépticos"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        6,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sangrado",
+      "digestivo",
+      "superior",
+      "muy",
+      "posiblemente",
+      "asociado",
+      "a",
+      "AINES"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "AINES",
+      "por",
+      "tiempo",
+      "porlongado",
+      "desencadenando",
+      "inicialmente",
+      "sintomas",
+      "dispépticos",
+      "y",
+      "ahora",
+      "una",
+      "hemorragía",
+      "de",
+      "vías",
+      "digestivas"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        6,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "recibió",
+      "haloperidol",
+      "IV",
+      "5mg",
+      ",",
+      "desde",
+      "entonces",
+      "confusa",
+      ",",
+      "con",
+      "rigidez",
+      "muscular",
+      "en",
+      "miembros",
+      "superiores",
+      ",",
+      "espasmos",
+      "musculares",
+      ",",
+      "relajación",
+      "de",
+      "esfinteres"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        10,
+        14,
+        "RAM"
+      ],
+      [
+        16,
+        17,
+        "RAM"
+      ],
+      [
+        19,
+        21,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "neuroleptico",
+      "maligno",
+      "por",
+      "asociación",
+      "con",
+      "haloperidol"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "haloperidol",
+      ",",
+      "pero",
+      "no",
+      "cumple",
+      "con",
+      "criterios",
+      ",",
+      "no",
+      "tiene",
+      "elevación",
+      "de",
+      "CPK",
+      ",",
+      "sin",
+      "hipertermia"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        8,
+        12,
+        "NO-RAM"
+      ],
+      [
+        14,
+        15,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hiperreflexia",
+      "de",
+      "predominio",
+      "en",
+      "miembros",
+      "inferiores",
+      ",",
+      "mioclonias",
+      ",",
+      "ataxia",
+      ",",
+      "midriasis",
+      ",",
+      "usa",
+      "ISRS",
+      "(",
+      "Escitalopram",
+      ")",
+      ",",
+      "creemos",
+      "que",
+      "lo",
+      "que",
+      "tiene",
+      "es",
+      "un",
+      "sindrome",
+      "serotoninergico"
+    ],
+    "ner": [
+      [
+        0,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ],
+      [
+        11,
+        11,
+        "RAM"
+      ],
+      [
+        16,
+        16,
+        "MED-RAM"
+      ],
+      [
+        26,
+        27,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hiperreflexia",
+      "generalziada",
+      "Asociación",
+      "temporal",
+      "a",
+      "uso",
+      "de",
+      "sicofármacos"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "síndrome",
+      "acinético-rígido",
+      "extrapiramidalismo",
+      "probablemente",
+      "secundario",
+      "al",
+      "haloperidol"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "haloperidol",
+      "que",
+      "concuerda",
+      "con",
+      "cambios",
+      "neurológicos",
+      ",",
+      "con",
+      "alteracio",
+      "nd",
+      "de",
+      "estado",
+      "de",
+      "consciente",
+      ",",
+      "rigidez",
+      "y",
+      "disautonomía"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        4,
+        5,
+        "RAM"
+      ],
+      [
+        8,
+        13,
+        "RAM"
+      ],
+      [
+        15,
+        15,
+        "RAM"
+      ],
+      [
+        17,
+        17,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "haloperidol",
+      "IV",
+      "5",
+      "mg",
+      "posteriormente",
+      "con",
+      "alteración",
+      "del",
+      "nivel",
+      "de",
+      "conciencia",
+      "rigidez",
+      "y",
+      "disautonomía"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "MED-RAM"
+      ],
+      [
+        6,
+        10,
+        "RAM"
+      ],
+      [
+        11,
+        11,
+        "RAM"
+      ],
+      [
+        13,
+        13,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "haloperidol",
+      "IV",
+      "5",
+      "mg",
+      ",",
+      "y",
+      "la",
+      "familiar",
+      "refiere",
+      "no",
+      "tuvo",
+      "recuperacion",
+      "de",
+      "de",
+      "conciencia",
+      ",",
+      "con",
+      "progresión",
+      "de",
+      "rigidez",
+      "(",
+      "de",
+      "predominio",
+      "en",
+      "hemicuerpo",
+      "derecho",
+      ",",
+      "en",
+      "posición",
+      "de",
+      "flexión",
+      ")",
+      "y",
+      "febrículas"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "MED-RAM"
+      ],
+      [
+        9,
+        14,
+        "RAM"
+      ],
+      [
+        17,
+        19,
+        "RAM"
+      ],
+      [
+        33,
+        33,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "recibió",
+      "haloperidol",
+      "presentando",
+      "episodio",
+      "de",
+      "rigidez",
+      "extrema",
+      "y",
+      "mutismo"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "síndrome",
+      "neuroléptico",
+      "maligno",
+      "por",
+      "haloperidol"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "con",
+      "la",
+      "metilprednisolona",
+      "exacerbacion",
+      "de",
+      "los",
+      "movimientos",
+      "e",
+      "inquietud"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "MED-RAM"
+      ],
+      [
+        3,
+        6,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "con",
+      "somnolencia",
+      "por",
+      "lo",
+      "que",
+      "se",
+      "suspende",
+      "clonazepam"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "se",
+      "dió",
+      "tratamiento",
+      "con",
+      "AINES",
+      ".",
+      "la",
+      "semana",
+      "pasada",
+      "con",
+      "hematemesis"
+    ],
+    "ner": [
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "anemia",
+      "grave",
+      "en",
+      "contexto",
+      "de",
+      "sobreanticoagulacion",
+      "con",
+      "warfarina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "dependencia",
+      "farmacológica",
+      "a",
+      "zopiclona",
+      "con",
+      "uso",
+      "crónico",
+      "y",
+      "a",
+      "dosis",
+      "altas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "anemia",
+      "grave",
+      "secundaria",
+      "a",
+      "hematoma",
+      "retroperitoneal",
+      "gigante",
+      "con",
+      "evidencia",
+      "de",
+      "sangrado",
+      "actuivo",
+      "por",
+      "arteria",
+      "lumbar",
+      "L3",
+      "en",
+      "contexto",
+      "de",
+      "sobreanticoagulación",
+      "con",
+      "warfarina",
+      "."
+    ],
+    "ner": [
+      [
+        19,
+        19,
+        "RAM"
+      ],
+      [
+        21,
+        21,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "choque",
+      "hemorrágico",
+      "por",
+      "sobreanticoagulación",
+      "por",
+      "warfarina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "tratamiento",
+      "con",
+      "ampicilina",
+      "/",
+      "sulbactam",
+      ",",
+      "el",
+      "paciente",
+      "presenta",
+      "eritema",
+      "generalizado",
+      "y",
+      "prurito"
+    ],
+    "ner": [
+      [
+        2,
+        4,
+        "MED-RAM"
+      ],
+      [
+        9,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Se",
+      "aplicó",
+      "Rituximab",
+      "hace",
+      "10",
+      "días",
+      ".",
+      "Posteriormente",
+      "con",
+      "dolor",
+      "bilateral",
+      "en",
+      "piernas",
+      ",",
+      "fiebre",
+      "objetiva",
+      "y",
+      "malestar"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "MED-RAM"
+      ],
+      [
+        9,
+        12,
+        "NO-RAM"
+      ],
+      [
+        14,
+        15,
+        "NO-RAM"
+      ],
+      [
+        17,
+        17,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "alprazolam",
+      "porque",
+      "le",
+      "daba",
+      "más",
+      "desespero"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "crisis",
+      "de",
+      "ansiedad",
+      "en",
+      "la",
+      "noche",
+      ".",
+      "Podría",
+      "tratarse",
+      "de",
+      "abstinencia",
+      "a",
+      "coadeina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sangrado",
+      "arterial",
+      "de",
+      "posible",
+      "origen",
+      "muscular",
+      "asociado",
+      "a",
+      "anticoagulación"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "tuvo",
+      "rash",
+      "posiblemente",
+      "postransfusion"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Presentó",
+      "sangrado",
+      "mayor",
+      "que",
+      "contraindica",
+      "la",
+      "anticoagulación"
+    ],
+    "ner": [
+      [
+        1,
+        2,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sangrado",
+      "espontáneo",
+      "hace",
+      "2",
+      "meses",
+      "(",
+      "(",
+      "hematoma",
+      "en",
+      "miembro",
+      "inferior",
+      ")",
+      "que",
+      "asocian",
+      "al",
+      "consumo",
+      "de",
+      "cúrcuma"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        17,
+        17,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "presentó",
+      "hematoma",
+      "espontáneo",
+      "en",
+      "miembro",
+      "inferior",
+      "asoadiado",
+      "a",
+      "consumo",
+      "de",
+      "cúrcuma"
+    ],
+    "ner": [
+      [
+        1,
+        5,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "eritema",
+      "al",
+      "aprecer",
+      "macular",
+      "y",
+      "prurito",
+      "con",
+      "administracion",
+      "de",
+      "plasma",
+      "fresco",
+      "congelado"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        9,
+        11,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "placas",
+      "eritematosas",
+      "múltiples",
+      "tipo",
+      "habones",
+      "en",
+      "cara",
+      "de",
+      "aproximadamente",
+      "1cm",
+      "asociadas",
+      "a",
+      "aplicación",
+      "de",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        6,
+        "RAM"
+      ],
+      [
+        14,
+        14,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sindorme",
+      "de",
+      "hombre",
+      "rojo",
+      "con",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "1ra",
+      "dosis",
+      "de",
+      "vancomicina",
+      "presenta",
+      "placas",
+      "eritematosas",
+      "en",
+      "rostro",
+      ".",
+      "Hoy",
+      "con",
+      "maculas",
+      "eritematosas",
+      "familiares",
+      "reportan",
+      "edema",
+      "en",
+      "labios"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        5,
+        8,
+        "RAM"
+      ],
+      [
+        12,
+        13,
+        "RAM"
+      ],
+      [
+        16,
+        18,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "primera",
+      "dosis",
+      "de",
+      "vancomicina",
+      "el",
+      "21",
+      "de",
+      "mayo",
+      "no",
+      "tenia",
+      "compromiso",
+      "de",
+      "piel",
+      "le",
+      "inician",
+      "la",
+      "primera",
+      "doiss",
+      "de",
+      "1",
+      "gramoa",
+      "las",
+      "18",
+      "horas",
+      "aproximadmaente",
+      "y",
+      "refiere",
+      "que",
+      "comenzo",
+      "a",
+      "experimentar",
+      "sensación",
+      "de",
+      "disnea",
+      "y",
+      "sensación",
+      "de",
+      "opresión",
+      "en",
+      "torax",
+      "con",
+      "palpitaciones"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        8,
+        12,
+        "NO-RAM"
+      ],
+      [
+        31,
+        33,
+        "RAM"
+      ],
+      [
+        35,
+        39,
+        "RAM"
+      ],
+      [
+        41,
+        41,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "segunda",
+      "dosis",
+      "de",
+      "vancomicina",
+      "infomran",
+      "que",
+      "comenzo",
+      "a",
+      "experimentar",
+      "lo",
+      "mismo",
+      ":",
+      "sensación",
+      "de",
+      "disnea",
+      "opresión",
+      "en",
+      "torax",
+      "dice",
+      "que",
+      "la",
+      "FC",
+      "le",
+      "aumento",
+      "hasta",
+      "140",
+      "latidos",
+      "minuto",
+      "maculas",
+      "eritematosas",
+      "mas",
+      "aumentadas",
+      "en",
+      "el",
+      "cuerpo",
+      "pero",
+      "SIN",
+      "prurito",
+      "y",
+      "sintio",
+      "que",
+      "los",
+      "labios",
+      "se",
+      "comenzaron",
+      "a",
+      "hinchar",
+      "y",
+      "la",
+      "lengua",
+      "a",
+      "arder"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        12,
+        14,
+        "RAM"
+      ],
+      [
+        15,
+        17,
+        "RAM"
+      ],
+      [
+        21,
+        27,
+        "RAM"
+      ],
+      [
+        28,
+        34,
+        "RAM"
+      ],
+      [
+        36,
+        37,
+        "NO-RAM"
+      ],
+      [
+        42,
+        46,
+        "RAM"
+      ],
+      [
+        49,
+        51,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "reacción",
+      "adversa",
+      "a",
+      "vancomicina",
+      "caracterizada",
+      "por",
+      "maculas",
+      "eritematosas",
+      "no",
+      "pruriginosas",
+      "sensación",
+      "de",
+      "disnea",
+      "pero",
+      "sin",
+      "disnea",
+      "ni",
+      "desaturación",
+      "taquicardia",
+      "opresión",
+      "en",
+      "torax",
+      "y",
+      "angioedema",
+      "de",
+      "labios",
+      "no",
+      "tuvo",
+      "los",
+      "signos",
+      "tipicos",
+      "de",
+      "sindrome",
+      "de",
+      "hombre",
+      "rojo"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "MED-RAM"
+      ],
+      [
+        10,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        15,
+        "NO-RAM"
+      ],
+      [
+        16,
+        17,
+        "NO-RAM"
+      ],
+      [
+        18,
+        21,
+        "RAM"
+      ],
+      [
+        23,
+        25,
+        "RAM"
+      ],
+      [
+        26,
+        35,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Presentó",
+      "posible",
+      "efecto",
+      "adverso",
+      "con",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        2,
+        3,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "nefritis",
+      "tubulointersticial",
+      "asociada",
+      "a",
+      "uso",
+      "de",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "brote",
+      "en",
+      "piel",
+      "por",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "lesiones",
+      "cutaneas",
+      "posterior",
+      "a",
+      "adminstracion",
+      "de",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sintomas",
+      "confusionales",
+      "con",
+      "las",
+      "benzodiacepinas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "despues",
+      "de",
+      "las",
+      "dos",
+      "dosis",
+      "de",
+      "meropenem",
+      "el",
+      "dia",
+      "d",
+      "ehoy",
+      "presenta",
+      "disnea",
+      "rash",
+      "con",
+      "broncoespamso",
+      "y",
+      "episodiso",
+      "de",
+      "hipotension"
+    ],
+    "ner": [
+      [
+        6,
+        6,
+        "MED-RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ],
+      [
+        13,
+        13,
+        "RAM"
+      ],
+      [
+        15,
+        15,
+        "RAM"
+      ],
+      [
+        17,
+        19,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "mientras",
+      "recibía",
+      "dosis",
+      "de",
+      "antibiótico",
+      "(",
+      "meropenem",
+      ")",
+      "nuevamente",
+      "con",
+      "disnea",
+      "y",
+      "destauración"
+    ],
+    "ner": [
+      [
+        6,
+        6,
+        "MED-RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "eritema",
+      "facil",
+      "desaturación",
+      "que",
+      "mejor",
+      "al",
+      "parar",
+      "la",
+      "aplicación",
+      "del",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "reacción",
+      "alérgica",
+      "a",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sibilancias",
+      "y",
+      "brote",
+      "en",
+      "cara",
+      "luego",
+      "de",
+      "aplicación",
+      "de",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        4,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "brote",
+      "y",
+      "broncoespasmo",
+      "luego",
+      "de",
+      "aplicación",
+      "de",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "quetiapina",
+      "porque",
+      "siente",
+      "que",
+      "se",
+      "pone",
+      "mas",
+      "ansiosa",
+      "e",
+      "inquieta"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "broncoespasmo",
+      "rash",
+      "y",
+      "desaturación",
+      "considerados",
+      "reacción",
+      "alergica",
+      "al",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "meropenem",
+      "presentó",
+      "empeoramiento",
+      "de",
+      "la",
+      "disnea",
+      "desaturación",
+      "hipotensión",
+      "y",
+      "prurito",
+      "generalizado"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        5,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ],
+      [
+        9,
+        10,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sintomas",
+      "respiratorios",
+      "durante",
+      "la",
+      "infusion",
+      "de",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "exantema",
+      "maculopapular",
+      "posibloemente",
+      "por",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hipotensión",
+      "posiblmente",
+      "aosciado",
+      "a",
+      "uso",
+      "de",
+      "diuretico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "brote",
+      "en",
+      "piel",
+      "que",
+      "se",
+      "asoció",
+      "a",
+      "meropenem"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "PANCITOPENIA",
+      "CON",
+      "INICIO",
+      "DE",
+      "ALOPURINOL"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Pancitopenia",
+      "asociado",
+      "a",
+      "consumo",
+      "de",
+      "alopurinol"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sangrado",
+      "gastrointestinal",
+      "alto",
+      "el",
+      "cual",
+      "está",
+      "muy",
+      "probablemente",
+      "relacionado",
+      "con",
+      "la",
+      "doble",
+      "antiagregación"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        11,
+        12,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sangrado",
+      "puede",
+      "estar",
+      "perpetuado",
+      "por",
+      "la",
+      "doble",
+      "antiagregación"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        6,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no",
+      "se",
+      "ha",
+      "tomado",
+      "el",
+      "minoxidil",
+      "desde",
+      "ancohe",
+      "porque",
+      "le",
+      "da",
+      "mucho",
+      "mareo"
+    ],
+    "ner": [
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "posterior",
+      "a",
+      "transfusión",
+      "ha",
+      "persisitido",
+      "febril"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "NO-MED"
+      ],
+      [
+        5,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "vacuna",
+      "de",
+      "la",
+      "fiebre",
+      "amarilla",
+      "y",
+      "meningococo",
+      "hoy",
+      "aparece",
+      "con",
+      "brote",
+      "generalizdo",
+      "pruriginoso"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-MED"
+      ],
+      [
+        6,
+        6,
+        "NO-MED"
+      ],
+      [
+        10,
+        12,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "reaccion",
+      "urticariforme",
+      "posterior",
+      "a",
+      "vacunacion",
+      "de",
+      "fiebre",
+      "amarilla",
+      "y",
+      "meningococo"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        6,
+        7,
+        "NO-MED"
+      ],
+      [
+        9,
+        9,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Urticaria",
+      "alérgica",
+      "Reacción",
+      "secundaria",
+      "a",
+      "aplicación",
+      "de",
+      "vacunación",
+      "de",
+      "fiebre",
+      "amarilla"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        7,
+        10,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "urticaria",
+      "aguda",
+      "al",
+      "parecer",
+      "en",
+      "relacion",
+      "con",
+      "administracion",
+      "de",
+      "vacunacion",
+      "con",
+      "fiebre",
+      "amarilla",
+      "y",
+      "Bexsero",
+      "meningococo",
+      "B"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        9,
+        12,
+        "NO-MED"
+      ],
+      [
+        14,
+        16,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "isoniazida",
+      "(",
+      "2",
+      "meses",
+      "aprox",
+      "(",
+      "Ingresó",
+      "por",
+      "hepatitis",
+      "sugestiva",
+      "de",
+      "DILI",
+      "por",
+      "este",
+      "medicamento"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        8,
+        11,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "isoniazida",
+      "fue",
+      "suspendida",
+      "por",
+      "toxicidad",
+      "hepatica",
+      "por",
+      "transaminasas",
+      "mayores",
+      "a",
+      "1000"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        4,
+        10,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Hepatitis",
+      "por",
+      "isoniazida"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "lacosamida",
+      "efecto",
+      "secundario",
+      "presentó",
+      "temblor"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "lamotrigina",
+      "recientemente",
+      "que",
+      "desencadenó",
+      "temblores"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "leve",
+      "eritema",
+      "en",
+      "cara",
+      "asociado",
+      "a",
+      "aplicación",
+      "de",
+      "metilprednisolona"
+    ],
+    "ner": [
+      [
+        1,
+        3,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "metrotexate",
+      "Injuria",
+      "hepatica",
+      "asociada",
+      "a",
+      "medicamentos"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        5,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "hepatotoxicidad",
+      "por",
+      "metrotrexate"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "lesión",
+      "hepática",
+      "por",
+      "el",
+      "metotrexate"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "DILI",
+      "por",
+      "metotrexate"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "metotrexate",
+      "con",
+      "alteración",
+      "de",
+      "función",
+      "hepática",
+      "dada",
+      "por",
+      "elevación",
+      "importante",
+      "de",
+      "transaminasas",
+      "y",
+      "leve",
+      "elevación",
+      "de",
+      "bilirrubinas"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        5,
+        "RAM"
+      ],
+      [
+        8,
+        11,
+        "RAM"
+      ],
+      [
+        13,
+        16,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Infliximab",
+      "presentó",
+      "prurito"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Infliximab",
+      "inició",
+      "con",
+      "prurito",
+      "generalizado",
+      "incluso",
+      "vulvar",
+      "y",
+      "con",
+      "aparición",
+      "de",
+      "placas",
+      "eritematosas",
+      "generalizadas",
+      "de",
+      "predominio",
+      "en",
+      "tronco",
+      "abdomen",
+      "e",
+      "ingle",
+      "muy",
+      "pruriginosas",
+      "anoche",
+      "con",
+      "limitación",
+      "para",
+      "el",
+      "sueño",
+      "además",
+      "con",
+      "cefalea",
+      "y",
+      "dolores",
+      "articulares"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        3,
+        6,
+        "RAM"
+      ],
+      [
+        9,
+        22,
+        "RAM"
+      ],
+      [
+        25,
+        28,
+        "RAM"
+      ],
+      [
+        31,
+        31,
+        "RAM"
+      ],
+      [
+        33,
+        34,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "prurito",
+      "generalizado",
+      "y",
+      "lesiones",
+      "en",
+      "piel",
+      "posterior",
+      "a",
+      "la",
+      "2da",
+      "dosis",
+      "del",
+      "Infliximab"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        5,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "infliximab",
+      "primera",
+      "aplicación",
+      "tuvo",
+      "prurito",
+      "generalizado",
+      "sin",
+      "brote"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        4,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "infliximab",
+      "presentando",
+      "ahora",
+      "brote",
+      "tipo",
+      "placas",
+      "eritematosas",
+      "generalizadas",
+      "y",
+      "sospecha",
+      "de",
+      "compromiso",
+      "en",
+      "vulva"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        3,
+        13,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Toxicodermia",
+      "por",
+      "Infliximab"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "infliximab",
+      "prurito",
+      "generalizado",
+      "con",
+      "aparición",
+      "de",
+      "placas",
+      "eritematosas",
+      "generalizadas",
+      "en",
+      "tronco",
+      "abdomen",
+      "muslos",
+      "adicional",
+      "sensación",
+      "de",
+      "ardor",
+      "y",
+      "prurito",
+      "en",
+      "vulva"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        20,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "prurito",
+      "y",
+      "erupción",
+      "cutánea",
+      "posterior",
+      "a",
+      "aplicaciónde",
+      "terpia",
+      "biológica",
+      "Infliximab"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        3,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "eritema",
+      "fijo",
+      "por",
+      "infliximab"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "quetiapina",
+      "refiere",
+      "somnolencia"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "quetiapina",
+      "disproséxica",
+      "y",
+      "somnolienta"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "encefalopatia",
+      "por",
+      "divalproato",
+      "de",
+      "sodio"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "encefalopatía",
+      "por",
+      "ácido",
+      "valpróico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "CPK",
+      "elevada",
+      "probable",
+      "miopatia",
+      "por",
+      "esteroides"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "lesiones",
+      "en",
+      "piel",
+      "se",
+      "suspende",
+      "lamotrigina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Brote",
+      "en",
+      "espalda",
+      "sospecha",
+      "de",
+      "reacción",
+      "adversa",
+      "cutánea",
+      "por",
+      "Lamotrigina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "inciaron",
+      "anticoagulación",
+      "posteriormente",
+      "inició",
+      "sangrado",
+      "en",
+      "materia",
+      "fecal"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        4,
+        7,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "aparente",
+      "toxicidad",
+      "por",
+      "metformina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "acidosis",
+      "metabólica",
+      "principalmente",
+      "láctica",
+      "multifactorial",
+      "sepsis",
+      "diarrea",
+      "metformina"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "acidosis",
+      "láctica",
+      "tipo",
+      "B",
+      "asociada",
+      "secundaria",
+      "a",
+      "uso",
+      "metformina"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "angioedema",
+      "asociado",
+      "con",
+      "diclofenaco"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "metformina",
+      "hizo",
+      "hiperlactatemia"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "convulsión", 
+      "febril" ,
+      "vacuna" ,
+      "neumocócica", 
+      "tipo B"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "multiples" ,
+      "episodios" ,
+      "tónico" ,
+      "clonicos",
+      "levetiracetam" ,
+      "genfar"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-MED"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sintomas" ,
+      "gastrointestinales" ,
+      "con" ,
+      "metotrexate"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "niega" ,
+      "alopecia",   
+      "no" ,
+      "lesiones" ,
+      "orales" ,
+      "no" ,
+      "brote",
+      "no" ,
+      "ulceras" ,
+      "no" ,
+      "ha" ,
+      "reportado" ,
+      "adenopatias" ,
+      "no" ,
+      "tos" ,
+      "no" ,
+      "disnea",
+      "no" ,
+      "dolor" ,
+      "toracico" ,
+      "no" ,
+      "dolor" ,
+      "abdominal" ,
+      "niega",
+      "hematuria"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        6,
+        "NO-RAM"
+      ], 
+      [
+        7,
+        8,
+        "NO-RAM"
+      ],
+      [
+        9,
+        12,
+        "NO-RAM"
+      ], 
+      [
+        13,
+        14,
+        "NO-RAM"
+      ],
+      [
+        15,
+        16,
+        "NO-RAM"
+      ],
+      [
+        17,
+        19,
+        "NO-RAM"
+      ],
+      [
+        20,
+        22,
+        "NO-RAM"
+      ],
+      [
+        23,
+        24,
+        "NO-RAM"
+      ]
+    ]
+  }, 
+  {
+    "tokenized_text": [
+      "sin",
+      "fiebre", 
+      "sin" , 
+      "dolor" , 
+      "en" , 
+      "el" , 
+      "pecho" , 
+      "sin" , 
+      "cefalea"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        8,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "dificultad" ,
+      "respiratorio", 
+      "sin" , 
+      "signos" , 
+      "de" , 
+      "deshidratación" , 
+      "sin" , 
+      "fiebre" , 
+      "sin" , 
+      "tos"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        8,
+        "NO-RAM"
+      ],
+      [
+        9,
+        12,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Niega" ,
+      "deposiciones" ,
+      "diarréicas"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "dificultad" ,
+      "respiratoria"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "cefalea" ,
+      "niega" ,
+      "edemas" ,
+      "niega" ,
+      "fiebre"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "niega" ,
+      "disnea" ,
+      "o",
+      "tos", 
+      "niega" ,
+      "episodios" ,
+      "de" ,
+      "emesis" ,
+      "o" ,
+      "deposiciones" ,
+      "diarréicas" ,
+      "niega" ,
+      "dolor" ,
+      "abdominal" ,
+      "cefalea" ,
+      "u" ,
+      "otros",
+      "síntomas"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        10,
+        "NO-RAM"
+      ],
+      [
+        11,
+        17,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no" ,
+      "dolor" ,
+      "pleurítico"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no" ,
+      "fiebre",
+      "no" ,
+      "hematuria"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "sintomas" ,
+      "respiratorios",
+      "sin",
+      "lesiones" ,
+      "piel"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],[
+        3,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "niega",
+      "sintomas" ,
+      "gnitourinarios",
+      "gastrointestinales", 
+      "sangrados"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "dolor" ,
+      "sin" ,
+      "lesiones" ,
+      "orales"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Niega" ,
+      "síntomas" ,
+      "respiratorios", 
+      "niega" ,
+      "hematemesis", 
+      "niega",
+      "diarrea", 
+      "niega", 
+      "melenas", 
+      "niega", 
+      "hematoquecia", 
+      "niega" ,
+      "síntomas" ,
+      "urinarios",
+      "irritativos", 
+      "niega" ,
+      "hematuria",
+      "Niega" ,
+      "síncope", 
+      "niega" ,
+      "disnea"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        8,
+        "NO-RAM"
+      ],
+      [
+        9,
+        10,
+        "NO-RAM"
+      ],
+      [
+        11,
+        14,
+        "NO-RAM"
+      ],
+      [
+        15,
+        16,
+        "NO-RAM"
+      ],
+      [
+        17,
+        18,
+        "NO-RAM"
+      ],
+      [
+        19,
+        20,
+       "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no" ,
+      "cefalea", 
+      "no" ,
+      "mareo", 
+      "orofaringe" ,
+      "sin" ,
+      "inflamación"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "niega" ,
+      "hematemesis"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "sintomas" ,
+      "urinarios" ,
+      "irritativos" ,
+      "ni",
+      "fiebre"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "debilidad" ,
+      "de" ,
+      "predominio" ,
+      "proximal" ,
+      "altas" ,
+      "dosis" ,
+      "de" ,
+      "estatinas"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "RAM"
+      ],
+      [
+        4,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "miopatia",
+      "Sospecho" ,
+      "por" ,
+      "estatinas"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "miopatía" ,
+      "necrosante" ,
+      "rosuvastatina" ,
+      "+" ,
+      "Rosuvastatina/ezetimibe"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        2,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "diarrea", 
+      "suspendo",
+      "bisacodilo"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "dolor", 
+      "niega" ,
+      "disnea",
+      "niega" ,
+      "sintomas" ,
+      "irritativos" ,
+      "urinarios"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "hipernatremia"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Hiperglicemia" ,
+      "secundaria" ,
+      "a" ,
+      "uso" ,
+      "de" ,
+      "metilprednisolona"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "hiperlactatemia"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "dificultad" ,
+      "para" ,
+      "respirar"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "No" ,
+      "dolor" ,
+      "torácico" ,
+      "No" ,
+      "disnea" ,
+      "paroxística" ,
+      "nocturna" ,
+      "No" ,
+      "edemas" ,
+      "periféricos" ,
+      "No" ,
+      "episodios" ,
+      "de" ,
+      "emesis"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        9,
+        "NO-RAM"
+      ],
+      [
+        10,
+        13,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "prurito",
+      "esencia",
+      "floral"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no" ,
+      "edema" ,
+      "de" ,
+      "orejas" ,
+      "no" ,
+      "adenopatias" ,
+      "palpables"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "alopurinol",
+      "reaccion" ,
+      "de" ,
+      "hipersensibilidad"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Alopurinol" ,
+      "sospecha" ,
+      "de" ,
+      "sindrome" ,
+      "de" ,
+      "steven" ,
+      "johnson"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        3,
+        6,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Síndrome" ,
+      "de" ,
+      "Stevens-Johnson",
+      "Necrolisis" ,
+      "Epidérmica" ,
+      "Tóxica", 
+      "SSJ/NET" ,
+      "por" ,
+      "Alopurinol"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        3,
+        6,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin",
+      "fascies" ,
+      "algicas" ,
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "dificultad" ,
+      "respiratoria"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "reacción" ,
+      "alérgica" ,
+      "en" ,
+      "piel" ,
+      "secundario" ,
+      "a" ,
+      "la" ,
+      "ingesta" ,
+      "de" ,
+      "alopurinol"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        9,
+        9,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Sin",
+      "compromiso" ,
+      "de" ,
+      "mucosa" ,
+      "yugal"
+    ],
+    "ner": [
+      [
+        0,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "No" ,
+      "lesiones" ,
+      "palmoplantales" ,
+      "No" ,
+      "alteraciones" ,
+      "de" ,
+      "las" ,
+      "uñas"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin",
+      "manifestaciones" ,
+      "claras" ,
+      "de" ,
+      "NET" ,
+      "o" ,
+      "SSJ"
+    ],
+    "ner": [
+      [
+        0,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "aparición" ,
+      "de" ,
+      "lesiones" ,
+      "en" ,
+      "mucosa" ,
+      "oral", 
+      "sin" ,
+      "nuevas" ,
+      "ampollas"
+    ],
+    "ner": [
+      [
+        0,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        9,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Reacción" ,
+      "de" ,
+      "hipersensibilidad" ,
+      "tardía" ,
+      "grave" ,
+      "por" ,
+      "alopurinol"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "eritrodermia", 
+      "al" ,
+      "parecer" ,
+      "con" ,
+      "Alopurinol"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "sangrado" ,
+      "activo"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "irritación" ,
+      "peritoneal"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "dependencia" ,
+      "a" ,
+      "zopiclona"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "sangrado"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sobreanticoagulación" ,
+      "con" ,
+      "warfarina"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "no" ,
+      "palpo" ,
+      "masas" ,
+      "ni" ,
+      "megalias"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Niega" ,
+      "sangrados"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "dolor", 
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "irritación" ,
+      "peritoneal"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "sangrado" ,
+      "activo"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "brote" ,
+      "maculopapular" ,
+      "agudo" ,
+      "asociado" ,
+      "a" ,
+      "fibre" ,
+      "y" ,
+      "compromiso" ,
+      "de" ,
+      "mucosas" ,
+      "sulfasalazina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        9,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Sin" ,
+      "eosinofilia"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "retinopatía" ,
+      "por" ,
+      "hidroxicloroquina"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sulfasalazina",  
+      "exantema" ,
+      "maculopapular" ,
+      "generalizado",
+      "levemente" ,
+      "pruriginoso" ,
+      "con" ,
+      "compromiso" ,
+      "inflamatorio" ,
+      "de" ,
+      "mucosas" ,
+      "ocular" , 
+      "oral" ,
+      "y" ,
+      "genital"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        14,
+        "RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "elevación" ,
+      "de" ,
+      "bilirrubinas"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "sin" ,
+      "lesiones" ,
+      "ampollosas"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "no",
+      "encuentro" ,
+      "adenopatías", 
+      "no" ,
+      "tiene" ,
+      "eosinofilia"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "presuntatoxicidad" ,
+      "macular" ,
+      "a" ,
+      "hidroxicloroquina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "toxicodermia" ,
+      "secundaria" ,
+      "al" ,
+      "uso" ,
+      "de" ,
+      "sulfazalasinano"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "carbamazepina",
+      "brote",
+      "maculopapular" ,
+      "extenso" ,
+      "sin" ,
+      "compromiso" ,
+      "de" ,
+      "mucosas" ,
+      "asociado" ,
+      "a" ,
+      "fiebre"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "MED-RAM"
+      ],
+      [
+        3,
+        7,
+        "NO-RAM"
+      ],
+      [
+        10,
+        10,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "no" ,
+      "escotomas", 
+      "no" ,
+      "náuseas" ,
+      "ni" ,
+      "emesis"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "toxicodermia" ,
+      "tipo" ,
+      "SJS/NET" ,
+      "posiblemente" ,
+      "por" ,
+      "sulfazalasina"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "sin" ,
+      "otras" ,
+      "lesiones" ,
+      "primarias", 
+      "sin" ,
+      "áreas" ,
+      "con" ,
+      "descamación"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "toxicidad" ,
+      "macular" ,
+      "a" ,
+      "hidroxicloroquina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+    "tokenized_text": [
+      "Carbamazepina" ,
+      "exantema" ,
+      "maculopapular" ,
+      "fiebre"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        2,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "sin" ,
+      "lesiones" ,
+      "en",
+      "párpados"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "sin" ,
+      "lesiones" ,
+      "en" ,
+      "lengua"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "Sin" ,
+      "afectación" ,
+      "palmoplantar"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "No" ,
+      "edema" ,
+      "centrofacial" ,
+      "Sin" ,
+      "ampollas" ,
+      "ni" ,
+      "nuevas" ,
+      "lesiones"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "Sin" ,
+      "cefalea", 
+      "dolor" ,
+      "torácico", 
+      "o",
+      "edemas"
+    ],
+    "ner": [
+      [
+        0,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "NET/SJS" ,
+      "por" ,
+      "sulfazalasina"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "No" ,
+      "sintomas" ,
+      "como" ,
+      "cefalea" ,
+      "disnea" ,
+      "dolor" ,
+      "abdominal"
+    ],
+    "ner": [
+      [
+        0,
+        7,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "sin" ,
+      "fascies" ,
+      "algicas", 
+      "sin" ,
+      "signos" ,
+      "de" ,
+      "dificultad" ,
+      "respiratoria" , 
+      "afebril"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        7,
+        "NO-RAM"
+      ],
+      [
+        8,
+        8,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "Sin" ,
+      "fiebre"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "Niega" ,
+      "fiebre" ,
+      "o" ,
+      "escalofríos",
+      "Niega" ,
+      "artralgias" ,
+      "actuales",
+      "Niega" ,
+      "síntomas" ,
+      "respiratorios", 
+      "gastrointestinales", 
+      "o" ,
+      "genitourinarios"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        12,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "Sin" ,
+      "afectación" ,
+      "palmoplantar" ,
+      "o" ,
+      "ungular"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "penicilina" ,
+      "por" ,
+      "angioedema" ,
+      "y" ,
+      "erupcion" ,
+      "cutanea"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        5,
+        "RAM"
+      ]  
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "TMP/SMX" ,
+      "sin" ,
+      "reaccion",
+      "adversa"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "NO-RAM"
+      ] 
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "erupcion",
+      "cutanea",
+      "a" ,
+      "la" ,
+      "penicilina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ] 
+    ]
+  },
+  {
+
+    "tokenized_text": [
+      "antbióticos" ,
+      "lesiones" ,
+      "abonosas" ,
+      "multiples" ,
+      "asociadas" ,
+      "a" ,
+      "prurito" ,
+      "sin" ,
+      "fiebre" ,
+      "sin" ,
+      "heridad" ,
+      "sin" ,
+      "disnea" ,
+      "sin" ,
+      "sintoams" ,
+      "gastrointestinales"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "RAM"
+      ] ,
+      [
+        7,
+        8,
+        "NO-RAM"
+      ] ,
+      [
+        9,
+        10,
+        "NO-RAM"
+      ] ,
+      [
+        11,
+        12,
+        "NO-RAM"
+      ],
+      [
+        13,
+        15,
+        "NO-RAM"
+      ] 
+    ]
+  
+  },
+  {
+
+    "tokenized_text": [
+      "sin" ,
+      "lesiones" ,
+      "y" ,
+      "asintomática", 
+      "sin" ,
+      "aparentes",
+      "caracetristicas" ,
+      "de" ,
+      "toxicocermia" ,
+      "ni" ,
+      "reacción" ,
+      "graves"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        3,
+        3,
+        "NO-RAM"
+      ] ,
+      [
+        4,
+        8,
+        "NO-RAM"
+      ] ,
+      [
+        9,
+        11,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+    "tokenized_text": [
+      "cefazolina" ,
+      "TMP/SMX" ,
+      "lesiones" ,
+      "cutáneas" ,
+      "eritema" ,
+      "de" ,
+      "pabellones" ,
+      "auriculares" ,
+      "y" ,
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        1,
+        "MED-RAM"
+      ] ,
+      [
+        2,
+        3,
+        "RAM"
+      ] ,
+      [
+        4,
+        7,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+    "tokenized_text": [
+      "cefazolina" ,
+      "eritema" ,
+      "en" ,
+      "cuello", 
+      "cara" ,
+      "y" ,
+      "pabellones" ,
+      "asociado" ,
+      "a" ,
+      "brote" ,
+      "y" ,
+      "prurito" ,
+      "generalizado" ,
+      "acompañado",
+      "de" ,
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        4,
+        "RAM"
+      ] ,
+      [
+        6,
+        12,
+        "RAM"
+      ] ,
+      [
+        14,
+        14,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Reacción" ,
+      "adversa" ,
+      "inmediata" ,
+      "a" ,
+      "cefazolina" ,
+      "y" ,
+      "TMP/SMX"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ] ,
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "habones", 
+      "sin" ,
+      "eritema", 
+      "sin" ,
+      "prurito"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ] ,
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "TMP/SMX" ,
+      "sin" ,
+      "reaccion",
+      "adversa"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        1,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "erupcion",
+      "cutanea" ,
+      "a" ,
+      "la" ,
+      "penicilina"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "antbióticos" ,
+      "presena" ,
+      "lesiones" ,
+      "abonosas",
+      "multiples",
+      "asociadas" ,
+      "a" ,
+      "prurito", 
+      "sin" ,
+      "fiebre", 
+      "sin" ,
+      "heridad", 
+      "sin" ,
+      "disnea", 
+      "sin" ,
+      "sintoams" ,
+      "gastrointestinales"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        2,
+        4,
+        "RAM"
+      ]
+    ,
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        8,
+        9,
+        "NO-RAM"
+      ],
+      [
+        10,
+        11,
+        "NO-RAM"
+      ],
+      [
+        12,
+        13,
+        "NO-RAM"
+      ],
+      [
+        14,
+        16,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "cefazolina" ,
+      "se" ,
+      "la" ,
+      "aplicaron" ,
+      "en" ,
+      "bolo" ,
+      "y",
+      "recibió" ,
+      "TMP/SMX" ,
+      "por" ,
+      "50 minutos" ,
+      "luego" ,
+      "de" ,
+      "lo" ,
+      "cual" ,
+      "tuvo" ,
+      "lesiones" ,
+      "cutáneas",
+      "eritema" ,
+      "de" ,
+      "pabellones" ,
+      "auriculares" ,
+      "y" ,
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ],
+      [
+        16,
+        17,
+        "RAM"
+      ],
+      [
+        18,
+        21,
+        "RAM"
+      ],
+      [
+        22,
+        22,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "cefazolina" ,
+      "paciente" ,
+      "presento" ,
+      "eritema" ,
+      "en" ,
+      "cuello" ,
+      "cara" ,
+      "y" ,
+      "pabellones" ,
+      "auriculares" ,
+      "asociado" ,
+      "a" ,
+      "brote" ,
+      "y" ,
+      "prurito" ,
+      "generalizado" ,
+      "acompañado",
+      "de" ,
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "MED-RAM"
+      ],
+      [
+        3,
+        9,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        15,
+        "RAM"
+      ],
+      [
+        18,
+        18,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Reacción" ,
+      "adversa" ,
+      "inmediata" ,
+      "a" ,
+      "cefazolina" ,
+      "y" ,
+      "TMP/SMX"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "habones", 
+      "sin" ,
+      "eritema", 
+      "sin" ,
+      "prurito"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "niega" ,
+      "cefalea" ,
+      "niega" ,
+      "dolor" ,
+      "torácico" ,
+      "niega" ,
+      "dolor" ,
+      "abdominal" ,
+      "niega" ,
+      "síntomas" ,
+      "urinarios" ,
+      "niega",
+      "síntomas" ,
+      "gastrointestinales"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        7,
+        "NO-RAM"
+      ],
+      [
+        8,
+        10,
+        "NO-RAM"
+      ],
+      [
+        11,
+        13,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "sindrome" ,
+      "de" ,
+      "dificultad",
+      "respiratoria"
+    ],
+    "ner": [
+      [
+        0,
+        4,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "no" ,
+      "doloroso"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "nauseas" ,
+      "ni" ,
+      "emesis"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Niega" ,
+      "diarrea" ,
+      "niega" ,
+      "deposiciones" ,
+      "con" ,
+      "sangre" ,
+      "o" ,
+      "oscuras" ,
+      "niega" ,
+      "hematemesis" ,
+      "niega" ,
+      "hematomas" ,
+      "de" ,
+      "fácil" ,
+      "aparición" ,
+      "niega" ,
+      "disuria" ,
+      "niega" ,
+      "hematuria" ,
+      "niega",
+      "gingivorragia"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        7,
+        "NO-RAM"
+      ],
+      [
+        8,
+        9,
+        "NO-RAM"
+      ],
+      [
+        10,
+        14,
+        "NO-RAM"
+      ],
+      [
+        15,
+        16,
+        "NO-RAM"
+      ],
+      [
+        17,
+        18,
+        "NO-RAM"
+      ],
+      [
+        19,
+        20,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "sangrado",
+      "activo"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "no" ,
+      "doloroso", 
+      "no" ,
+      "masas" ,
+      "ni" ,
+      "megalias"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "se" ,
+      "con" ,
+      "encuentra" ,
+      "taponamiento" ,
+      "nasal" ,
+      "sin" ,
+      "sangrado"
+    ],
+    "ner": [
+      [
+        5,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Se" ,
+      "siente" ,
+      "maluco" ,
+      "sin" ,
+      "recurrencia" ,
+      "del" ,
+      "sangrado" ,
+      "sin" ,
+      "sangrado" ,
+      "por" ,
+      "otra" ,
+      "región" ,
+      "anatómica" ,
+      "sin" ,
+      "dolor" ,
+      "en",
+      "ninguna" ,
+      "parte", 
+      "niega" ,
+      "cefalea", 
+      "niega",
+      "cualquier", 
+      "otro"
+    ],
+    "ner": [
+      [
+        3,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        12,
+        "NO-RAM"
+      ],
+      [
+        8,
+        17,
+        "NO-RAM"
+      ],
+      [
+        18,
+        19,
+        "NO-RAM"
+      ],
+      [
+        20,
+        22,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Recibió" ,
+      "inmunoglobulina" ,
+      "con" ,
+      "episodio" ,
+      "de" ,
+      "escalofríos" ,
+      "e" ,
+      "hipotensión"
+    ],
+    "ner": [
+      [
+        1,
+        1,
+        "MED-RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "dosis" ,
+      "de" ,
+      "inmunoglobulina" ,
+      "por" ,
+      "hipotensión", 
+      "fiebre" ,
+      "y" ,
+      "escalofríos"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "MED-RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ]
+    ]
+  
+  },
+    {
+
+
+    "tokenized_text": [
+      "Finalizando" ,
+      "la" ,
+      "infusión" ,
+      "de" ,
+      "inmunoglobulina" ,
+      "el" ,
+      "paciente" ,
+      "presentó" ,
+      "fiebre" , 
+      "cefalea" , 
+      "taquicardia" ,
+      "e" ,
+      "hipotensión" , 
+      "mejoró" ,
+      "al",
+      "disminuir" ,
+      "la" ,
+      "velocidad" ,
+      "de" ,
+      "infusión"
+    ],
+    "ner": [
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Niega" ,
+      "cefalea",
+      "Niega" ,
+      "lesiones" ,
+      "en" ,
+      "cavidad" ,
+      "oral", 
+      "odinofagia" ,
+      "o" ,
+      "disfagia" ,
+      "Niega" ,
+      "lesiones" ,
+      "en" ,
+      "piel", 
+      "no" ,
+      "se" ,
+      "ha" ,
+      "palpado" ,
+      "adenopatias"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        9,
+        "NO-RAM"
+      ],
+      [
+        10,
+        13,
+        "NO-RAM"
+      ],
+      [
+        14,
+        18,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Aceptables" ,
+      "condiciones" ,
+      "generales" ,
+      "alerta" ,
+      "hidratado" ,
+      "sin" ,
+      "disnea" ,
+      "sin" ,
+      "dolor"
+    ],
+    "ner": [
+      [
+        5,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        8,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Niega" ,
+      "cefalea",
+      "Niega" ,
+      "lesiones" ,
+      "en" ,
+      "cavidad" ,
+      "oral" , 
+      "odinofagia" ,
+      "o" ,
+      "disfagia"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        9,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "inmdeiatamente",
+      "posterior" ,
+      "a" ,
+      "infusión" ,
+      "de" ,
+      "pipetazo" ,
+      "inicia" ,
+      "con" ,
+      "habones", 
+      "rash", 
+      "calor" ,
+      "y" ,
+      "sensación" ,
+      "de" ,
+      "disnea"
+    ],
+    "ner": [
+      [
+        5,
+        5,
+        "MED-RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        14,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "SIn" ,
+      "choque" ,
+      "Sin" ,
+      "dolor" ,
+      "abdominal" ,
+      "SIn" ,
+      "angioedema"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "No" ,
+      "tiene" ,
+      "angioedema" ,
+      "No" ,
+      "tiene" ,
+      "anafilaxia" ,
+      "No" ,
+      "tiene" ,
+      "broncoespasmo" ,
+      "Signos" ,
+      "vitales" ,
+      "normales"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        5,
+        "NO-RAM"
+      ],
+      [
+        6,
+        8,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "La",
+      "reacción" ,
+      "alérgica" ,
+      "se" ,
+      "manifestó" ,
+      "con" ,
+      "habones" ,
+      "y" ,
+      "leve" ,
+      "disnea",
+      "Suspendemos" ,
+      "piptaz"
+    ],
+    "ner": [
+      [
+        6,
+        6,
+        "RAM"
+      ],
+      [
+        8,
+        9,
+        "RAM"
+      ],
+      [
+        11,
+        11,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "inicia" ,
+      "dosis" ,
+      "de" ,
+      "piepracilina" ,
+      "tazobactam",
+      "presenta" ,
+      "prurito" , 
+      "calor" , 
+      "lesiones" ,
+      "tipo",
+      "habon" , 
+      "ansiedad" , 
+      "disnea" , 
+      "sudoracion" ,
+      "y" ,
+      "edema" ,
+      "en" ,
+      "cara"
+    ],
+    "ner": [
+      [
+        4,
+        5,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "RAM"
+      ],
+      [
+        7,
+        9,
+        "RAM"
+      ],
+      [
+        10,
+        10,
+        "RAM"
+      ],
+      [
+        11,
+        11,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        16,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Se" ,
+      "queja" ,
+      "de" ,
+      "mucho" ,
+      "malestar" ,
+      "con" ,
+      "acetaminofen" , 
+      "suspendo"
+    ],
+    "ner": [
+      [
+        4,
+        4,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "niega" ,
+      "disnea", 
+      "niega",
+      "cefalea", 
+      "niega" ,
+      "otros" ,
+      "sintomas"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        6,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "neurotoxicdad" ,
+      "por" ,
+      "isoniazida"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        2,
+        2,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin" ,
+      "taquicardia", 
+      "sin" ,
+      "oxígeno"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Niega" ,
+      "cefalea", 
+      "niega" ,
+      "sintomas" ,
+      "respiratorios" ,
+      "niega" ,
+      "sintomas" ,
+      "gastrointestinales" ,
+      "niega" ,
+      "fiebre" ,
+      "niega" ,
+      "trauma"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        7,
+        "NO-RAM"
+      ],
+      [
+        8,
+        9,
+        "NO-RAM"
+      ],
+      [
+        10,
+        11,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "sin",
+      "náuseas", 
+      "sin" ,
+      "emesis", 
+      "no" ,
+      "ingugitación"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Esta" ,
+      "presentando" ,
+      "temblor",
+      "posiblemente" ,
+      "inducido" ,
+      "por" ,
+      "el" ,
+      "divalproato"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Trombocitopenia" ,
+      "leve-moderada" ,
+      "en" ,
+      "estudio",
+      "sospecha" ,
+      "de" ,
+      "inducida" ,
+      "por" ,
+      "medicamentos" ,
+      "Ac valproico"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "trombocitopenia",
+      "inducida" ,
+      "por" ,
+      "heparina"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        3,
+        3,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "se" ,
+      "difirió" ,
+      "por" ,
+      "trombocitopenia", 
+      "se" ,
+      "sospecha",
+      "secundaria" ,
+      "a" ,
+      "divalproato"
+    ],
+    "ner": [
+      [
+        3,
+        3,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Esta" ,
+      "presentando" ,
+      "temblor" ,
+      "y" ,
+      "trombocitopenia" ,
+      "posiblemente" ,
+      "inducido" ,
+      "por" ,
+      "el" ,
+      "divalproato"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "cefepime" ,
+      "y" ,
+      "vancomicina",
+      "Presenta" ,
+      "lesión" ,
+      "renal", 
+      "con" ,
+      "creatinina" ,
+      "de" ,
+      "3, 7" ,
+      "que" ,
+      "mejoró" ,
+      "a" ,
+      "1, 4"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "MED-RAM"
+      ],
+      [
+        4,
+        9,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "mielotoxicicidad" ,
+      "en" ,
+      "contexto" ,
+      "de" ,
+      "manejo" ,
+      "antibiotico"
+    ],
+    "ner": [
+      [
+        0,
+        0,
+        "RAM"
+      ],
+      [
+        5,
+        5,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "presenta" ,
+      "RASH" ,
+      "pruriginoso" ,
+      "generalizado" ,
+      "con" ,
+      "inicio" ,
+      "en",
+      "pancitopenia" ,
+      "Hemograma" ,
+      "de" ,
+      "ingreso",
+      "sin" ,
+      "citopenias" ,
+      "La" ,
+      "asociación" ,
+      "mas" ,
+      "reciente" ,
+      "es" ,
+      "con" ,
+      "ceftriaxona" ,
+      "pero" ,
+      "previamente" ,
+      "había" ,
+      "recibido" ,
+      "pip/tazo" ,
+      "y",
+      "vancomicina"
+    ],
+    "ner": [
+      [
+        0,
+        3,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "RAM"
+      ],
+      [
+        19,
+        19,
+        "RAM"
+      ],
+      [
+        24,
+        26,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "reacción" ,
+      "alergica" ,
+      "tardía" ,
+      "a" ,
+      "betalaactamico" ,
+      "con",
+      "compromiso" ,
+      "en" ,
+      "piel" ,
+      "y" ,
+      "medular",
+      "neutropenia" ,
+      "febril" ,
+      "y" ,
+      "disfunción" ,
+      "multiorganica" ,
+      "que" ,
+      "viene" ,
+      "en" ,
+      "resolución"
+    ],
+    "ner": [
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        5,
+        10,
+        "RAM"
+      ],
+      [
+        11,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        15,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Suspendido" ,
+      "hace" ,
+      "muchos" ,
+      "años" ,
+      "leflunomida" ,
+      "según" ,
+      "hija" ,
+      "por" ,
+      "brote" ,
+      "y" ,
+      "según" ,
+      "historia" ,
+      "por" ,
+      "neuropatía"
+    ],
+    "ner": [
+      [
+        4,
+        4,
+        "MED-RAM"
+      ],
+      [
+        8,
+        8,
+        "RAM"
+      ],
+      [
+        13,
+        13,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "toxicidad" ,
+      "medular" ,
+      "al",
+      "parecer" ,
+      "antibióticos"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "RAM"
+      ],
+      [
+        4,
+        4,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "se" ,
+      "inicia",
+      "piperacilina" ,
+      "tazobactam", 
+      "posteriormente" ,
+      "choque" ,
+      "con" ,
+      "compromiso" ,
+      "hepatico", 
+      "y" ,
+      "renal" ,
+      "y" ,
+      "pancitopenia" 
+    ],
+    "ner": [
+      [
+        2,
+        3,
+        "MED-RAM"
+      ],
+      [
+        5,
+        10,
+        "RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Niega" ,
+      "fiebre", 
+      "desestima" ,
+      "escalofrío", 
+      "niega" ,
+      "edemas", 
+      "niega" ,
+      "sintomas" ,
+      "urinarios" ,
+      "bajos" ,
+      "irritativos" ,
+      "u" ,
+      "obstructivos", 
+      "niega",
+      "cambios" ,
+      "en" ,
+      "hábito" ,
+      "inestinal", 
+      "niega",
+      "lesiones" ,
+      "dermatológicas", 
+      "niega" ,
+      "sintomas" ,
+      "respiratorios", 
+      "niega" ,
+      "viajes" ,
+      "recientes"
+    ],
+    "ner": [
+      [
+        0,
+        1,
+        "NO-RAM"
+      ],
+      [
+        2,
+        3,
+        "NO-RAM"
+      ],
+      [
+        4,
+        5,
+        "NO-RAM"
+      ],
+      [
+        6,
+        12,
+        "NO-RAM"
+      ],
+      [
+        13,
+        17,
+        "NO-RAM"
+      ],
+      [
+        18,
+        20,
+        "NO-RAM"
+      ],
+      [
+        21,
+        23,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "nefritis" ,
+      "tubulo" ,
+      "intersticial" ,
+      "por" ,
+      "consumo" ,
+      "de" ,
+      "AINES"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "antecedente" ,
+      "de" ,
+      "abuso" ,
+      "del" ,
+      "consumo" ,
+      "del" ,
+      "naproxeno", 
+      "siendo" ,
+      "impresion",
+      "diagnostica" ,
+      "nefritis" ,
+      "instercial" ,
+      "aguda",
+      "por" ,
+      "AINES"
+    ],
+    "ner": [
+      [
+        6,
+        6,
+        "MED-RAM"
+      ],
+      [
+        10,
+        12,
+        "RAM"
+      ],
+      [
+        14,
+        14,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "En" ,
+      "dias" ,
+      "previo" ,
+      "hiptension" ,
+      "ortostatica", 
+      "se" ,
+      "disminyo" ,
+      "clonidina"
+    ],
+    "ner": [
+      [
+        3,
+        4,
+        "RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "posterior" ,
+      "a" ,
+      "la" ,
+      "aplicación" ,
+      "de" ,
+      "analgésicos",
+      "diclofenaco" ,
+      "hidromorfona" ,
+      "y" ,
+      "acetaminofen" ,
+      "inicia" ,
+      "con" ,
+      "hipotensión" ,
+      "sudoración" ,
+      "malestar" ,
+      "general"
+    ],
+    "ner": [
+      [
+        5,
+        5,
+        "MED-RAM"
+      ],
+      [
+        6,
+        6,
+        "MED-RAM"
+      ],
+      [
+        7,
+        7,
+        "MED-RAM"
+      ],
+      [
+        9,
+        9,
+        "MED-RAM"
+      ],
+      [
+        12,
+        12,
+        "RAM"
+      ],
+      [
+        13,
+        13,
+        "RAM"
+      ],
+      [
+        14,
+        15,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "PAciente" ,
+      "no" ,
+      "presentó" ,
+      "rash", 
+      "disnea", 
+      "sin" ,
+      "sibilancias", 
+      "sin" ,
+      "emesis"
+    ],
+    "ner": [
+      [
+        1,
+        4,
+        "NO-RAM"
+      ],
+      [
+        5,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        8,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+  
+      "dosis" ,
+      "de" ,
+      "diclofenao" ,
+      "75" ,
+      "mg" ,
+      "IV" ,
+      "en" ,
+      "la" ,
+      "madrugada" ,
+      "y" ,
+      "de" ,
+      "forma" ,
+      "rapida" ,
+      "la" ,
+      "paciente",
+      "presenta" ,
+      "en" ,
+      "palabras" ,
+      "de" ,
+      "piquiña" ,
+      "en" ,
+      "las" ,
+      "palmas" ,
+      "y" ,
+      "cuero" ,
+      "cabelludo"
+    ],
+    "ner": [
+      [
+        2,
+        2,
+        "MED-RAM"
+      ],
+      [
+        19,
+        25,
+        "RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "con" ,
+      "depresión" ,
+      "respiratoria" ,
+      "que" ,
+      "respondio" ,
+      "a" ,
+      "la" ,
+      "aplicación" ,
+      "de" ,
+      "naloxona",
+      "al" ,
+      "parecer" ,
+      "se" ,
+      "tomo" ,
+      "una" ,
+      "metadona" ,
+      "que",
+      "consume" ,
+      "cronicamente"
+    ],
+    "ner": [
+      [
+        1,
+        2,
+        "RAM"
+      ],
+      [
+        15,
+        15,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "ayer" ,
+      "episodio" ,
+      "de" ,
+      "depreseión" ,
+      "respiratoria" ,
+      "por" ,
+      "consumo" ,
+      "de" ,
+      "metadona" ,
+      "y" ,
+      "recibia",
+      "hidromorfona" ,
+      "de" ,
+      "rescates"
+    ],
+    "ner": [
+      [
+        3,
+        4,
+        "RAM"
+      ],
+      [
+        8,
+        8,
+        "MED-RAM"
+      ],
+      [
+        11,
+        11,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+   {
+
+
+    "tokenized_text": [
+      "Ha" ,
+      "tenido" ,
+      "episodios" ,
+      "de" ,
+      "emesis" ,
+      "pero" ,
+      "madre",
+      "refiere" ,
+      "último" ,
+      "ayer" ,
+      "en" ,
+      "la" ,
+      "noche",
+      "que" ,
+      "han" ,
+      "asociado" ,
+      "a" ,
+      "colocación" ,
+      "de" ,
+      "antiinflamatorio."
+    ],
+    "ner": [
+      [
+        5,
+        5,
+        "RAM"
+      ],
+      [
+        20,
+        20,
+        "MED-RAM"
+      ]
+    ]
+  
+  },
+  {
+
+
+    "tokenized_text": [
+      "Sin" ,
+      "deterioro" ,
+      "neurológico", 
+      "sin" ,
+      "nuevos" ,
+      "picos" ,
+      "febriles", 
+      "sin" ,
+      "signos" ,
+      "de",
+      "bajo" ,
+      "gasto", 
+      "no" ,
+      "apariencia" ,
+      "tóxica"
+    ],
+    "ner": [
+      [
+        0,
+        2,
+        "NO-RAM"
+      ],
+      [
+        3,
+        6,
+        "NO-RAM"
+      ],
+      [
+        7,
+        11,
+        "NO-RAM"
+      ],
+      [
+        12,
+        14,
+        "NO-RAM"
+      ]
+    ]
+  
+  },
+
+
+]
